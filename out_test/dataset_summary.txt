@@ -1,0 +1,7 @@
+windows: 828  features: 88
+label sources: {'default': 552, 'filename (inferred)': 276}
+
+split              test  train  val
+device_name                        
+aa:bb:cc:00:00:01   110    334  108
+aa:bb:cc:00:00:02    55    167   54

@@ -1,0 +1,6 @@
+{
+ "precision": 1.0,
+ "recall": 1.0,
+ "f1": 1.0,
+ "note": "template-disjoint synthetic test; retrain on real data for the thesis"
+}

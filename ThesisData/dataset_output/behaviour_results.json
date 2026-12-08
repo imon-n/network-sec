@@ -1,0 +1,36 @@
+{
+  "n_features": 88,
+  "n_train": 29605,
+  "n_validation": 9809,
+  "n_test": 9867,
+  "C03_autoencoder": {
+    "per_type": {
+      "all": {
+        "n_train": 29595,
+        "threshold": 1.0763697290420537
+      }
+    },
+    "auroc_attack_vs_benign": 0.9539787126203751,
+    "tpr": 0.5,
+    "fpr": 0.00446021287379625,
+    "tpr_by_attack": {
+      "unknown_attack": 0.5
+    }
+  },
+  "C04_attack_classifier": {
+    "test": {
+      "accuracy": 0.9971622580318232,
+      "macro_f1": 0.4992895564802598
+    },
+    "classes": [
+      "benign",
+      "unknown_attack"
+    ],
+    "latency_ms": 0.8566350000364764
+  },
+  "fusion_OR": {
+    "tpr": 0.5,
+    "fpr": 0.007095793208312215
+  },
+  "unseen_attack_experiment": {}
+}

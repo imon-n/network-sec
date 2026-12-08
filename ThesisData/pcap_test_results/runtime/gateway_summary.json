@@ -1,0 +1,18 @@
+{
+  "windows": 12,
+  "devices": 2,
+  "known_windows": 0,
+  "unknown_windows": 12,
+  "identity_mismatch_windows": 0,
+  "ae_flagged_windows": 12,
+  "attack_classifier_flagged_windows": 0,
+  "l2_alert_windows": 0,
+  "alerts": 2,
+  "probation_devices": 2,
+  "probation_windows_required": 24,
+  "mahalanobis_threshold": 13.337067056011097,
+  "runtime_ms": 76.591,
+  "runtime_ms_per_window": 6.383,
+  "mud_checks": 0,
+  "note": "Inference only. Metrics such as TPR/FPR are not calculated because raw PCAP windows do not contain verified ground-truth labels."
+}

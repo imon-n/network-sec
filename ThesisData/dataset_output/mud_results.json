@@ -1,0 +1,633 @@
+[
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "00:02:75:f6:e3:cb",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "00:02:75:f6:e3:cb",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "00:02:75:f6:e3:cb",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 1c:fe:2b:98:16:dd",
+    "device": "00:02:75:f6:e3:cb",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "1c:fe:2b:98:16:dd",
+    "signature_valid": true,
+    "violation_rate": 0.08333333333333333,
+    "reasons": {
+      "port 53": 2
+    },
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "1c:fe:2b:98:16:dd",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "1c:fe:2b:98:16:dd",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "1c:fe:2b:98:16:dd",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "3c:18:a0:41:c3:a0",
+    "signature_valid": true,
+    "violation_rate": 0.041666666666666664,
+    "reasons": {
+      "rate": 1,
+      "fan-out": 1
+    },
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "3c:18:a0:41:c3:a0",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "3c:18:a0:41:c3:a0",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "3c:18:a0:41:c3:a0",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "3c:f8:62:d4:99:eb",
+    "signature_valid": true,
+    "violation_rate": 0.20833333333333334,
+    "reasons": {
+      "rate": 5
+    },
+    "n_windows": 24,
+    "decision": "ask_admin"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "3c:f8:62:d4:99:eb",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "3c:f8:62:d4:99:eb",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "3c:f8:62:d4:99:eb",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "40:4c:ca:f9:83:fc",
+    "signature_valid": true,
+    "violation_rate": 0.041666666666666664,
+    "reasons": {
+      "port 53": 1
+    },
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "40:4c:ca:f9:83:fc",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "40:4c:ca:f9:83:fc",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "40:4c:ca:f9:83:fc",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "50:02:91:c9:4b:b5",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "50:02:91:c9:4b:b5",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "50:02:91:c9:4b:b5",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "50:02:91:c9:4b:b5",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "68:57:2d:56:ac:47",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "68:57:2d:56:ac:47",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "68:57:2d:56:ac:47",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "68:57:2d:56:ac:47",
+    "signature_valid": true,
+    "violation_rate": 0.125,
+    "reasons": {
+      "rate": 3
+    },
+    "n_windows": 24,
+    "decision": "ask_admin"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "70:ee:50:6b:a8:1a",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "70:ee:50:6b:a8:1a",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "70:ee:50:6b:a8:1a",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "70:ee:50:6b:a8:1a",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "84:f3:eb:0d:7f:2e",
+    "signature_valid": true,
+    "violation_rate": 0.041666666666666664,
+    "reasons": {
+      "port 80": 1
+    },
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "84:f3:eb:0d:7f:2e",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "84:f3:eb:0d:7f:2e",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "84:f3:eb:0d:7f:2e",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "9c:8e:cd:1d:ab:9f",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "9c:8e:cd:1d:ab:9f",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "9c:8e:cd:1d:ab:9f",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "9c:8e:cd:1d:ab:9f",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "9c:9c:1f:0c:88:68",
+    "signature_valid": true,
+    "violation_rate": 0.08333333333333333,
+    "reasons": {
+      "port 80": 2
+    },
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "9c:9c:1f:0c:88:68",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "9c:9c:1f:0c:88:68",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "9c:9c:1f:0c:88:68",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "ac:f1:08:4e:00:82",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "ac:f1:08:4e:00:82",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "ac:f1:08:4e:00:82",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "ac:f1:08:4e:00:82",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "b0:c5:54:59:2e:99",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "b0:c5:54:59:2e:99",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "b0:c5:54:59:2e:99",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "b0:c5:54:59:2e:99",
+    "signature_valid": true,
+    "violation_rate": 0.25,
+    "reasons": {
+      "rate": 6
+    },
+    "n_windows": 24,
+    "decision": "ask_admin"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "b8:27:eb:82:05:a1",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "b8:27:eb:82:05:a1",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "b8:27:eb:82:05:a1",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "b8:27:eb:82:05:a1",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "b8:27:eb:d7:50:f4",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "b8:27:eb:d7:50:f4",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "b8:27:eb:d7:50:f4",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "b8:27:eb:d7:50:f4",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "b8:5f:98:d0:76:e6",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "b8:5f:98:d0:76:e6",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "b8:5f:98:d0:76:e6",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "b8:5f:98:d0:76:e6",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "1 genuine package + own traffic",
+    "device": "c4:dd:57:13:07:c6",
+    "signature_valid": true,
+    "violation_rate": 0.0,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "accept"
+  },
+  {
+    "case": "2 tampered package",
+    "device": "c4:dd:57:13:07:c6",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "3 forged signature",
+    "device": "c4:dd:57:13:07:c6",
+    "signature_valid": false,
+    "violation_rate": null,
+    "reasons": {},
+    "n_windows": 24,
+    "decision": "reject"
+  },
+  {
+    "case": "4 genuine package + traffic of 00:02:75:f6:e3:cb",
+    "device": "c4:dd:57:13:07:c6",
+    "signature_valid": true,
+    "violation_rate": 0.125,
+    "reasons": {
+      "rate": 3
+    },
+    "n_windows": 24,
+    "decision": "ask_admin"
+  }
+]

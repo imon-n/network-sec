@@ -1,0 +1,2274 @@
+{
+  "Amazon Alexa Eco Dot 1 BT_1c_fe_2b_98_16_dd|1c:fe:2b:98:16:dd|5416": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.028314920142292976,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 80.25,
+        "shap": 119482.5084815344
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.584555,
+        "shap": 16622.05531740853
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.2361929416656494,
+        "shap": -3214.935595665546
+      },
+      {
+        "feature": "win_mean",
+        "value": 3165.0,
+        "shap": 1995.2694484724534
+      },
+      {
+        "feature": "win_std",
+        "value": 1639.0,
+        "shap": 1292.216844936318
+      }
+    ]
+  },
+  "Amazon Alexa Eco Dot 1 BT_1c_fe_2b_98_16_dd|1c:fe:2b:98:16:dd|5427": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.009665030986070633,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 73.33333333333333,
+        "shap": 119436.2238315982
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 10.245013,
+        "shap": 16620.242956312824
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.6666666666666666,
+        "shap": 1829.5810474077355
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.1871089935302734,
+        "shap": -1590.0784328120922
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 7.333333333333333,
+        "shap": 1043.886932448133
+      }
+    ]
+  },
+  "Amazon Alexa Eco Dot 1 BT_1c_fe_2b_98_16_dd|1c:fe:2b:98:16:dd|5842": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.00453574676066637,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 71.5,
+        "shap": 119526.32152754115
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 6.932775,
+        "shap": 16718.547781392866
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.104943037033081,
+        "shap": -1873.7223357374114
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.5,
+        "shap": 1718.6517344262572
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 5.5,
+        "shap": 1039.8818691964996
+      }
+    ]
+  },
+  "Amazon Alexa Eco Dot 1 BT_1c_fe_2b_98_16_dd|1c:fe:2b:98:16:dd|6045": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.009752205573022366,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 73.33333333333333,
+        "shap": 119459.73818107511
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 10.241557,
+        "shap": 16632.772145819035
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.6666666666666666,
+        "shap": 1829.393849582314
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.1884850263595581,
+        "shap": -1590.389046679489
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 7.333333333333333,
+        "shap": 1047.8474244528406
+      }
+    ]
+  },
+  "Amazon Alexa Eco Dot 1 BT_1c_fe_2b_98_16_dd|1c:fe:2b:98:16:dd|6076": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.009765155613422394,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 73.33333333333333,
+        "shap": 119436.32679131083
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 10.185082,
+        "shap": 16630.50164302088
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.6666666666666666,
+        "shap": 1829.553412945963
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.1879005432128906,
+        "shap": -1584.7533767435948
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 7.333333333333333,
+        "shap": 1046.9720490846162
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5462": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.19971977174282074,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 79.0,
+        "shap": 119472.89991016862
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.968207,
+        "shap": 16241.811942832031
+      },
+      {
+        "feature": "win_mean",
+        "value": 9342.4,
+        "shap": 3913.5041931842024
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.755359411239624,
+        "shap": -3732.8478175606983
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 12.0,
+        "shap": 1166.6077334813783
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5540": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.28566309809684753,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 81.42857142857143,
+        "shap": 119473.5780160813
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.967208,
+        "shap": 16210.351202096508
+      },
+      {
+        "feature": "win_mean",
+        "value": 9342.4,
+        "shap": 3913.4665130535136
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.705116351445516,
+        "shap": -3736.2880627468876
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 12.2,
+        "shap": 1167.6031633867528
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5606": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.21721778810024261,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 81.75,
+        "shap": 119476.77339823674
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.950412,
+        "shap": 27601.76586698528
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 20.33333333333333,
+        "shap": -10094.948781409832
+      },
+      {
+        "feature": "win_mean",
+        "value": 5837.333333333333,
+        "shap": 3979.0031075160023
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.4421149889628092,
+        "shap": -3145.8595316447154
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5618": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.1985034942626953,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 80.2,
+        "shap": 119473.34557531182
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.971848,
+        "shap": 16257.777309629624
+      },
+      {
+        "feature": "win_mean",
+        "value": 8028.0,
+        "shap": 3997.0282102458496
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.5282992720603943,
+        "shap": -3219.3044469790207
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 15.25,
+        "shap": 1163.8712273295737
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5684": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.24477767944335938,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 89.0,
+        "shap": 119137.22235147364
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.948884,
+        "shap": 27586.87469316704
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 20.33333333333333,
+        "shap": -10098.148491697502
+      },
+      {
+        "feature": "win_mean",
+        "value": 5837.333333333333,
+        "shap": 4067.4513478922036
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.3895884752273559,
+        "shap": -3108.004753362972
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5696": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.24964961409568787,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 80.2,
+        "shap": 119473.2803124445
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.965879,
+        "shap": 16209.803965296915
+      },
+      {
+        "feature": "win_mean",
+        "value": 8028.0,
+        "shap": 3920.042404694831
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.5675694942474365,
+        "shap": -3282.348516893356
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 15.25,
+        "shap": 1164.6972995554709
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5762": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.26439476013183594,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 84.4,
+        "shap": 119354.39119676649
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.95808,
+        "shap": 27599.708871732815
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 20.33333333333333,
+        "shap": -10078.667311744184
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.8170024752616882,
+        "shap": -4023.8606699615166
+      },
+      {
+        "feature": "win_mean",
+        "value": 5837.333333333333,
+        "shap": 3808.9738208262693
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5774": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.20760180056095123,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 80.2,
+        "shap": 119473.13880417561
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.963179,
+        "shap": 16245.61492396192
+      },
+      {
+        "feature": "win_mean",
+        "value": 8028.0,
+        "shap": 3919.856149044019
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.6167852282524109,
+        "shap": -3287.436670136789
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 15.25,
+        "shap": 1160.643528274157
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5827": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.0874888896942139,
+    "top_features": [
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 14.332321166992188
+      },
+      {
+        "feature": "port_53_ratio",
+        "value": 0.125,
+        "recon_error": 8.642014503479004
+      },
+      {
+        "feature": "tcpflag_syn_ratio",
+        "value": 1.0,
+        "recon_error": 8.409334182739258
+      },
+      {
+        "feature": "port_443_ratio",
+        "value": 0.0,
+        "recon_error": 7.715428829193115
+      },
+      {
+        "feature": "uniq_dst_mac",
+        "value": 2.0,
+        "recon_error": 6.080901145935059
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5840": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.25003260374069214,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 89.0,
+        "shap": 119129.17508550762
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.964292,
+        "shap": 27528.041527493107
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 20.33333333333333,
+        "shap": -10101.724928212489
+      },
+      {
+        "feature": "win_mean",
+        "value": 5837.333333333333,
+        "shap": 4008.3835629438395
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.2291889190673828,
+        "shap": -2988.386742723877
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5852": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.3343217670917511,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 85.25,
+        "shap": 119482.37111389388
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.965401,
+        "shap": 16209.234102662484
+      },
+      {
+        "feature": "win_mean",
+        "value": 8028.0,
+        "shap": 3926.6100965830265
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.871923049290975,
+        "shap": -3777.6219512199873
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 15.25,
+        "shap": 1167.503274194476
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|5930": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.20556126534938812,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 79.42857142857143,
+        "shap": 119471.53769740833
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.970511,
+        "shap": 16232.956365023134
+      },
+      {
+        "feature": "win_mean",
+        "value": 8028.0,
+        "shap": 3972.0882263861618
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.4661271969477336,
+        "shap": -3176.6925465063446
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 15.25,
+        "shap": 1160.5822027745107
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|6008": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.34552761912345886,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 85.25,
+        "shap": 119505.7370487432
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.966332,
+        "shap": 16208.988982610428
+      },
+      {
+        "feature": "win_mean",
+        "value": 8028.0,
+        "shap": 3926.6100965830265
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.9821422894795736,
+        "shap": -3771.672056821795
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 15.25,
+        "shap": 1171.709432985172
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|6074": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.19724620878696442,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 77.4,
+        "shap": 119471.164680251
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.965709,
+        "shap": 27597.56020431283
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 20.33333333333333,
+        "shap": -10089.170287287126
+      },
+      {
+        "feature": "win_mean",
+        "value": 5837.333333333333,
+        "shap": 3887.0263274132244
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.341821014881134,
+        "shap": -3273.4271941479747
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|6086": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.2245766520500183,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 82.66666666666667,
+        "shap": 119478.2662956561
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.968551,
+        "shap": 16244.967919286531
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.6807034015655518,
+        "shap": -3881.85222136342
+      },
+      {
+        "feature": "win_mean",
+        "value": 8028.0,
+        "shap": 3793.408970168747
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 15.25,
+        "shap": 1166.6122578794377
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|6230": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.20198379456996918,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 77.4,
+        "shap": 119471.16456832369
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.942402,
+        "shap": 27580.627293905498
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 20.33333333333333,
+        "shap": -10050.740561732206
+      },
+      {
+        "feature": "win_mean",
+        "value": 5837.333333333333,
+        "shap": 3996.361537604134
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.2768489718437195,
+        "shap": -3298.70597825069
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|6242": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.22615599632263184,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 80.2,
+        "shap": 119292.65289886373
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.951718,
+        "shap": 16243.59167701635
+      },
+      {
+        "feature": "win_mean",
+        "value": 8028.0,
+        "shap": 3935.6783693083876
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.8631700277328491,
+        "shap": -3775.306558546016
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 15.25,
+        "shap": 1167.6396098063688
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|6308": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.28969523310661316,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 90.5,
+        "shap": 119303.01923312728
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 29.969916,
+        "shap": 27588.206883381918
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 20.33333333333333,
+        "shap": -10090.250716723007
+      },
+      {
+        "feature": "iat_mean",
+        "value": 0.9149293899536132,
+        "shap": -3857.400074490239
+      },
+      {
+        "feature": "win_mean",
+        "value": 5837.333333333333,
+        "shap": 3815.7420849085265
+      }
+    ]
+  },
+  "AMCREST WIFI CAMERA BT_9c_8e_cd_1d_ab_9f|9c:8e:cd:1d:ab:9f|6367": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 2.252727508544922,
+    "top_features": [
+      {
+        "feature": "uniq_dst_port",
+        "value": 8.0,
+        "recon_error": 47.545291900634766
+      },
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.6,
+        "recon_error": 39.59663009643555
+      },
+      {
+        "feature": "tcpflag_rst_cnt",
+        "value": 3.0,
+        "recon_error": 26.222349166870117
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.2,
+        "recon_error": 6.769082546234131
+      },
+      {
+        "feature": "tcpflag_unique",
+        "value": 3.0,
+        "recon_error": 6.707581996917725
+      }
+    ]
+  },
+  "att_sent_uprint_15_1_84_f3_eb_0d_7f_2e|84:f3:eb:0d:7f:2e|468": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.5818469524383545,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 1.0,
+        "recon_error": 70.32588958740234
+      },
+      {
+        "feature": "mqtt_type_entropy",
+        "value": -0.0,
+        "recon_error": 19.720766067504883
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 0.0,
+        "recon_error": 18.36380958557129
+      },
+      {
+        "feature": "uniq_dst_port",
+        "value": 2.0,
+        "recon_error": 3.3193469047546387
+      },
+      {
+        "feature": "msg_len_std",
+        "value": 0.0,
+        "recon_error": 2.105679512023926
+      }
+    ]
+  },
+  "att_sent_uprint_15_1_9c_9c_1f_0c_88_68|9c:9c:1f:0c:88:68|404": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.8205580711364746,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 1.0,
+        "recon_error": 85.48296356201172
+      },
+      {
+        "feature": "mqtt_type_entropy",
+        "value": -0.0,
+        "recon_error": 17.47303581237793
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 0.0,
+        "recon_error": 16.29038429260254
+      },
+      {
+        "feature": "port_80_ratio",
+        "value": 0.0,
+        "recon_error": 4.9319586753845215
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 3.320824146270752
+      }
+    ]
+  },
+  "att_sent_uprint_15_1_9c_9c_1f_0c_88_68|9c:9c:1f:0c:88:68|405": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.5884357690811157,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 0.0,
+        "recon_error": 52.82257843017578
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 3.0,
+        "recon_error": 35.6716194152832
+      },
+      {
+        "feature": "msg_len_std",
+        "value": 0.0,
+        "recon_error": 7.425665855407715
+      },
+      {
+        "feature": "tcpflag_psh_cnt",
+        "value": 7.0,
+        "recon_error": 6.011831283569336
+      },
+      {
+        "feature": "mqtt_type_entropy",
+        "value": 0.9709505944546686,
+        "recon_error": 3.6888248920440674
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_2_b8_27_eb_d7_50_f4|b8:27:eb:d7:50:f4|358": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.6604808568954468,
+    "top_features": [
+      {
+        "feature": "tcpflag_rst_cnt",
+        "value": 2.0,
+        "recon_error": 37.77240753173828
+      },
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.1111111111111111,
+        "recon_error": 22.715457916259766
+      },
+      {
+        "feature": "uniq_dst_mac",
+        "value": 1.0,
+        "recon_error": 11.344510078430176
+      },
+      {
+        "feature": "win_std",
+        "value": 26528.68444105059,
+        "recon_error": 7.163723945617676
+      },
+      {
+        "feature": "size_std",
+        "value": 40.382340180300346,
+        "recon_error": 6.829792022705078
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_2_b8_27_eb_d7_50_f4|b8:27:eb:d7:50:f4|392": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 3.0272109508514404,
+    "top_features": [
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.25,
+        "recon_error": 73.90458679199219
+      },
+      {
+        "feature": "win_mean",
+        "value": 376.5,
+        "recon_error": 11.09646224975586
+      },
+      {
+        "feature": "topic_unique",
+        "value": 1.0,
+        "recon_error": 8.067756652832031
+      },
+      {
+        "feature": "tcp_len_std",
+        "value": 49.79646071760522,
+        "recon_error": 7.624863624572754
+      },
+      {
+        "feature": "port_80_ratio",
+        "value": 0.1666666666666666,
+        "recon_error": 7.27410888671875
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_84_f3_eb_0d_7f_2e|84:f3:eb:0d:7f:2e|301": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.5807862281799316,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 1.0,
+        "recon_error": 70.60160827636719
+      },
+      {
+        "feature": "mqtt_type_entropy",
+        "value": -0.0,
+        "recon_error": 19.487714767456055
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 0.0,
+        "recon_error": 18.104673385620117
+      },
+      {
+        "feature": "uniq_dst_port",
+        "value": 2.0,
+        "recon_error": 3.328529119491577
+      },
+      {
+        "feature": "port_443_ratio",
+        "value": 0.0,
+        "recon_error": 2.1720707416534424
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_84_f3_eb_0d_7f_2e|84:f3:eb:0d:7f:2e|302": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.3175078630447388,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 0.0,
+        "recon_error": 54.359352111816406
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 3.0,
+        "recon_error": 36.89720916748047
+      },
+      {
+        "feature": "msg_len_std",
+        "value": 0.0,
+        "recon_error": 4.1861724853515625
+      },
+      {
+        "feature": "topic_unique",
+        "value": 4.0,
+        "recon_error": 3.5406064987182617
+      },
+      {
+        "feature": "ttl_std",
+        "value": 0.0,
+        "recon_error": 2.3984317779541016
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_9c_9c_1f_0c_88_68|9c:9c:1f:0c:88:68|215": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.2873737812042236,
+    "top_features": [
+      {
+        "feature": "port_80_ratio",
+        "value": 1.0,
+        "recon_error": 58.03438949584961
+      },
+      {
+        "feature": "tcpflag_syn_ratio",
+        "value": 1.0,
+        "recon_error": 19.478307723999023
+      },
+      {
+        "feature": "tcpflag_syn_cnt",
+        "value": 4.0,
+        "recon_error": 4.924519062042236
+      },
+      {
+        "feature": "port_53_ratio",
+        "value": 0.0,
+        "recon_error": 3.8996493816375732
+      },
+      {
+        "feature": "uniq_dst_mac",
+        "value": 1.0,
+        "recon_error": 3.484687566757202
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_9c_9c_1f_0c_88_68|9c:9c:1f:0c:88:68|216": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.1605279445648193,
+    "top_features": [
+      {
+        "feature": "port_80_ratio",
+        "value": 1.0,
+        "recon_error": 56.849327087402344
+      },
+      {
+        "feature": "tcpflag_syn_ratio",
+        "value": 1.0,
+        "recon_error": 19.558208465576172
+      },
+      {
+        "feature": "port_53_ratio",
+        "value": 0.0,
+        "recon_error": 4.062747955322266
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 2.397052764892578
+      },
+      {
+        "feature": "uniq_dst_mac",
+        "value": 1.0,
+        "recon_error": 2.1280455589294434
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_9c_9c_1f_0c_88_68|9c:9c:1f:0c:88:68|218": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.153537392616272,
+    "top_features": [
+      {
+        "feature": "port_80_ratio",
+        "value": 1.0,
+        "recon_error": 56.78539276123047
+      },
+      {
+        "feature": "tcpflag_syn_ratio",
+        "value": 1.0,
+        "recon_error": 19.080883026123047
+      },
+      {
+        "feature": "port_53_ratio",
+        "value": 0.0,
+        "recon_error": 4.312197685241699
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 2.3537251949310303
+      },
+      {
+        "feature": "tcpflag_ack_ratio",
+        "value": 0.0,
+        "recon_error": 2.0422041416168213
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_9c_9c_1f_0c_88_68|9c:9c:1f:0c:88:68|220": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.1535372734069824,
+    "top_features": [
+      {
+        "feature": "port_80_ratio",
+        "value": 1.0,
+        "recon_error": 56.78539276123047
+      },
+      {
+        "feature": "tcpflag_syn_ratio",
+        "value": 1.0,
+        "recon_error": 19.080883026123047
+      },
+      {
+        "feature": "port_53_ratio",
+        "value": 0.0,
+        "recon_error": 4.31219482421875
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 2.3537256717681885
+      },
+      {
+        "feature": "tcpflag_ack_ratio",
+        "value": 0.0,
+        "recon_error": 2.0422048568725586
+      }
+    ]
+  },
+  "att_sent_uprint_dec_15_9c_9c_1f_0c_88_68|9c:9c:1f:0c:88:68|280": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.8602607250213623,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 1.0,
+        "recon_error": 44.69495391845703
+      },
+      {
+        "feature": "msg_len_std",
+        "value": 38.0,
+        "recon_error": 20.496789932250977
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 29.79187062867244,
+        "recon_error": 15.216364860534668
+      },
+      {
+        "feature": "topic_unique",
+        "value": 5.0,
+        "recon_error": 6.9383320808410645
+      },
+      {
+        "feature": "tcp_td_mean",
+        "value": 0.2325697272727272,
+        "recon_error": 6.245242118835449
+      }
+    ]
+  },
+  "att_sent_upritn_dec_15_2_b8_27_eb_d7_50_f4|b8:27:eb:d7:50:f4|358": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.6604808568954468,
+    "top_features": [
+      {
+        "feature": "tcpflag_rst_cnt",
+        "value": 2.0,
+        "recon_error": 37.77239990234375
+      },
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.1111111111111111,
+        "recon_error": 22.71546745300293
+      },
+      {
+        "feature": "uniq_dst_mac",
+        "value": 1.0,
+        "recon_error": 11.34450626373291
+      },
+      {
+        "feature": "win_std",
+        "value": 26528.68444105059,
+        "recon_error": 7.163721561431885
+      },
+      {
+        "feature": "size_std",
+        "value": 40.382340180300346,
+        "recon_error": 6.8297882080078125
+      }
+    ]
+  },
+  "att_sent_upritn_dec_15_2_b8_27_eb_d7_50_f4|b8:27:eb:d7:50:f4|392": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 3.0272109508514404,
+    "top_features": [
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.25,
+        "recon_error": 73.90460968017578
+      },
+      {
+        "feature": "win_mean",
+        "value": 376.5,
+        "recon_error": 11.096460342407227
+      },
+      {
+        "feature": "topic_unique",
+        "value": 1.0,
+        "recon_error": 8.067755699157715
+      },
+      {
+        "feature": "tcp_len_std",
+        "value": 49.79646071760522,
+        "recon_error": 7.624863624572754
+      },
+      {
+        "feature": "port_80_ratio",
+        "value": 0.1666666666666666,
+        "recon_error": 7.27410364151001
+      }
+    ]
+  },
+  "attacksplug_40_4c_ca_f7_d5_48|40:4c:ca:f7:d5:48|34": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.465592861175537,
+    "top_features": [
+      {
+        "feature": "tcp_len_mean",
+        "value": 372.0,
+        "recon_error": 73.875244140625
+      },
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 55.59195327758789
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 43.99254608154297
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 34.155799865722656
+      },
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.0,
+        "recon_error": 29.8613224029541
+      }
+    ]
+  },
+  "dec_3_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|438": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.005066222045570612,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 122.0,
+        "shap": 120305.87850073565
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 6.639076,
+        "shap": 28097.943426199265
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 68.0,
+        "shap": -9858.178155181507
+      },
+      {
+        "feature": "msg_len_mean",
+        "value": 108.0,
+        "shap": -1933.8715310963446
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.5,
+        "shap": 1720.1014218819664
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2015": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.5716561079025269,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 1.0,
+        "recon_error": 71.56769561767578
+      },
+      {
+        "feature": "mqtt_type_entropy",
+        "value": -0.0,
+        "recon_error": 19.01100730895996
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 0.0,
+        "recon_error": 18.237293243408203
+      },
+      {
+        "feature": "uniq_dst_port",
+        "value": 2.0,
+        "recon_error": 3.137223482131958
+      },
+      {
+        "feature": "win_mean",
+        "value": 1971.1818181818185,
+        "recon_error": 2.1520509719848633
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2016": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.3113951683044434,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 0.0,
+        "recon_error": 54.40713882446289
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 3.0,
+        "recon_error": 35.87760543823242
+      },
+      {
+        "feature": "msg_len_std",
+        "value": 0.0,
+        "recon_error": 5.62770414352417
+      },
+      {
+        "feature": "topic_unique",
+        "value": 4.0,
+        "recon_error": 3.4119625091552734
+      },
+      {
+        "feature": "ttl_std",
+        "value": 0.0,
+        "recon_error": 2.45156192779541
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2048": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.2500863075256348,
+    "top_features": [
+      {
+        "feature": "tcp_td_std",
+        "value": 152.81219622075426,
+        "recon_error": 12.953631401062012
+      },
+      {
+        "feature": "msg_len_min",
+        "value": 109.0,
+        "recon_error": 6.883072853088379
+      },
+      {
+        "feature": "msg_unique_ratio",
+        "value": 1.0,
+        "recon_error": 6.7895050048828125
+      },
+      {
+        "feature": "mqtt_len_min",
+        "value": 134.0,
+        "recon_error": 6.660856246948242
+      },
+      {
+        "feature": "mqtt_len_mean",
+        "value": 134.0,
+        "recon_error": 6.585104942321777
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2064": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.005151913966983557,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 122.5,
+        "shap": 120313.72186227892
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 6.612897,
+        "shap": 27985.858938065725
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 68.5,
+        "shap": -9884.519906008485
+      },
+      {
+        "feature": "msg_len_mean",
+        "value": 109.0,
+        "shap": -1981.8455544087535
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.5,
+        "shap": 1720.4187472570788
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2068": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.1614305973052979,
+    "top_features": [
+      {
+        "feature": "tcp_td_std",
+        "value": 152.85820470337444,
+        "recon_error": 11.974431991577148
+      },
+      {
+        "feature": "msg_unique_ratio",
+        "value": 1.0,
+        "recon_error": 5.952320575714111
+      },
+      {
+        "feature": "msg_len_min",
+        "value": 109.0,
+        "recon_error": 5.9210662841796875
+      },
+      {
+        "feature": "mqtt_len_min",
+        "value": 134.0,
+        "recon_error": 5.7008795738220215
+      },
+      {
+        "feature": "mqtt_len_mean",
+        "value": 134.0,
+        "recon_error": 5.635805130004883
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2133": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.163301944732666,
+    "top_features": [
+      {
+        "feature": "tcp_td_std",
+        "value": 152.62122244071392,
+        "recon_error": 11.867911338806152
+      },
+      {
+        "feature": "msg_unique_ratio",
+        "value": 1.0,
+        "recon_error": 5.983191967010498
+      },
+      {
+        "feature": "msg_len_min",
+        "value": 109.0,
+        "recon_error": 5.959066390991211
+      },
+      {
+        "feature": "mqtt_len_min",
+        "value": 134.0,
+        "recon_error": 5.734740257263184
+      },
+      {
+        "feature": "mqtt_len_mean",
+        "value": 134.0,
+        "recon_error": 5.67125940322876
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2135": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.005168566480278969,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 122.5,
+        "shap": 120313.04191980445
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 6.633102,
+        "shap": 27977.20093296319
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 68.5,
+        "shap": -9884.520478978699
+      },
+      {
+        "feature": "msg_len_mean",
+        "value": 109.0,
+        "shap": -1981.8657187549359
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.5,
+        "shap": 1720.6967282614535
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2136": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.246571660041809,
+    "top_features": [
+      {
+        "feature": "tcp_td_std",
+        "value": 183.51141347817247,
+        "recon_error": 13.470797538757324
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 392.678135,
+        "recon_error": 6.375411033630371
+      },
+      {
+        "feature": "msg_unique_ratio",
+        "value": 1.0,
+        "recon_error": 5.39933443069458
+      },
+      {
+        "feature": "msg_len_min",
+        "value": 109.0,
+        "recon_error": 5.269959449768066
+      },
+      {
+        "feature": "mqtt_len_mean",
+        "value": 134.0,
+        "recon_error": 5.008070468902588
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2199": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.160555362701416,
+    "top_features": [
+      {
+        "feature": "tcp_td_std",
+        "value": 153.83125257330286,
+        "recon_error": 12.173615455627441
+      },
+      {
+        "feature": "msg_unique_ratio",
+        "value": 1.0,
+        "recon_error": 5.633353233337402
+      },
+      {
+        "feature": "msg_len_min",
+        "value": 109.0,
+        "recon_error": 5.532884120941162
+      },
+      {
+        "feature": "mqtt_len_min",
+        "value": 134.0,
+        "recon_error": 5.304750919342041
+      },
+      {
+        "feature": "mqtt_len_mean",
+        "value": 134.0,
+        "recon_error": 5.2565107345581055
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2215": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.2497695684432983,
+    "top_features": [
+      {
+        "feature": "tcp_td_std",
+        "value": 183.64209690606063,
+        "recon_error": 13.513365745544434
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 392.838684,
+        "recon_error": 6.412243843078613
+      },
+      {
+        "feature": "msg_unique_ratio",
+        "value": 1.0,
+        "recon_error": 5.3345489501953125
+      },
+      {
+        "feature": "msg_len_min",
+        "value": 109.0,
+        "recon_error": 5.19075870513916
+      },
+      {
+        "feature": "mqtt_len_mean",
+        "value": 134.0,
+        "recon_error": 4.929790019989014
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2303": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 2.3119499683380127,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 1.0,
+        "recon_error": 66.54583740234375
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 35.59377286361572,
+        "recon_error": 18.476398468017578
+      },
+      {
+        "feature": "msg_len_std",
+        "value": 49.5,
+        "recon_error": 17.84397315979004
+      },
+      {
+        "feature": "topic_unique",
+        "value": 5.0,
+        "recon_error": 17.05809783935547
+      },
+      {
+        "feature": "tcp_td_mean",
+        "value": 0.4229828571428571,
+        "recon_error": 9.095406532287598
+      }
+    ]
+  },
+  "dec_8_sentry_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|2528": {
+    "label": "unknown_attack",
+    "method": "shap_treeexplainer",
+    "ae_score": 0.005152933299541473,
+    "top_features": [
+      {
+        "feature": "size_mean",
+        "value": 122.5,
+        "shap": 120313.37267680498
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 6.60969,
+        "shap": 28116.861963798434
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 68.5,
+        "shap": -9885.26322423914
+      },
+      {
+        "feature": "msg_len_mean",
+        "value": 109.0,
+        "shap": -1981.838644889163
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.5,
+        "shap": 1720.6967282614535
+      }
+    ]
+  },
+  "LG SMART TV BT_ac_f1_08_4e_00_82|ac:f1:08:4e:00:82|3428": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 4.280555248260498,
+    "top_features": [
+      {
+        "feature": "tcp_td_max",
+        "value": 1459.520751,
+        "recon_error": 177.80836486816406
+      },
+      {
+        "feature": "tcp_td_std",
+        "value": 280.4653659903624,
+        "recon_error": 95.29346466064453
+      },
+      {
+        "feature": "tcp_td_mean",
+        "value": 57.33241492307692,
+        "recon_error": 26.513351440429688
+      },
+      {
+        "feature": "tcpflag_psh_cnt",
+        "value": 8.0,
+        "recon_error": 12.859786987304688
+      },
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.1538461538461538,
+        "recon_error": 9.47472095489502
+      }
+    ]
+  },
+  "LG SMART TV BT_ac_f1_08_4e_00_82|ac:f1:08:4e:00:82|3464": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 7.193823337554932,
+    "top_features": [
+      {
+        "feature": "tcpflag_rst_cnt",
+        "value": 2.0,
+        "recon_error": 237.17230224609375
+      },
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 1.0,
+        "recon_error": 215.97137451171875
+      },
+      {
+        "feature": "uniq_dst_port",
+        "value": 2.0,
+        "recon_error": 18.42354965209961
+      },
+      {
+        "feature": "port_443_ratio",
+        "value": 0.0,
+        "recon_error": 11.882509231567383
+      },
+      {
+        "feature": "size_std",
+        "value": 158.34161207876622,
+        "recon_error": 10.824965476989746
+      }
+    ]
+  },
+  "LG SMART TV BT_ac_f1_08_4e_00_82|ac:f1:08:4e:00:82|3788": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.4968982934951782,
+    "top_features": [
+      {
+        "feature": "tcp_td_max",
+        "value": 1459.845462,
+        "recon_error": 63.69147491455078
+      },
+      {
+        "feature": "tcp_td_mean",
+        "value": 114.63693415384616,
+        "recon_error": 18.376264572143555
+      },
+      {
+        "feature": "tcp_td_std",
+        "value": 388.3658012948451,
+        "recon_error": 9.34305191040039
+      },
+      {
+        "feature": "tcpflag_rst_cnt",
+        "value": 1.0,
+        "recon_error": 4.325647830963135
+      },
+      {
+        "feature": "iat_max",
+        "value": 1.071026086807251,
+        "recon_error": 4.0605597496032715
+      }
+    ]
+  },
+  "LG SMART TV BT_ac_f1_08_4e_00_82|ac:f1:08:4e:00:82|3856": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 3.1721277236938477,
+    "top_features": [
+      {
+        "feature": "tcp_td_mean",
+        "value": 340.035103,
+        "recon_error": 105.28237915039062
+      },
+      {
+        "feature": "tcp_len_mean",
+        "value": 0.0,
+        "recon_error": 33.302921295166016
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.0,
+        "recon_error": 21.331195831298828
+      },
+      {
+        "feature": "tcp_td_std",
+        "value": 0.0,
+        "recon_error": 20.280550003051758
+      },
+      {
+        "feature": "uniq_dst_mac",
+        "value": 1.0,
+        "recon_error": 17.807275772094727
+      }
+    ]
+  },
+  "LG SMART TV BT_ac_f1_08_4e_00_82|ac:f1:08:4e:00:82|4148": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 4.654912948608398,
+    "top_features": [
+      {
+        "feature": "tcp_td_max",
+        "value": 1459.759504,
+        "recon_error": 166.56814575195312
+      },
+      {
+        "feature": "tcp_td_std",
+        "value": 297.6859903081307,
+        "recon_error": 58.04374694824219
+      },
+      {
+        "feature": "ttl_std",
+        "value": 47.64377072492153,
+        "recon_error": 42.520790100097656
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.2698848961707629,
+        "recon_error": 28.586345672607422
+      },
+      {
+        "feature": "tcp_td_mean",
+        "value": 63.48844882608697,
+        "recon_error": 25.9051456451416
+      }
+    ]
+  },
+  "LG SMART TV BT_ac_f1_08_4e_00_82|ac:f1:08:4e:00:82|4216": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.2614891529083252,
+    "top_features": [
+      {
+        "feature": "tcp_td_mean",
+        "value": 226.671421,
+        "recon_error": 33.43588638305664
+      },
+      {
+        "feature": "tcp_td_max",
+        "value": 340.032586,
+        "recon_error": 25.396398544311523
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.0,
+        "recon_error": 10.23696231842041
+      },
+      {
+        "feature": "uniq_dst_mac",
+        "value": 1.0,
+        "recon_error": 9.836976051330566
+      },
+      {
+        "feature": "tcp_len_zero_ratio",
+        "value": 1.0,
+        "recon_error": 4.37529182434082
+      }
+    ]
+  },
+  "LG SMART TV BT_ac_f1_08_4e_00_82|ac:f1:08:4e:00:82|4321": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 10.777741432189941,
+    "top_features": [
+      {
+        "feature": "tcpflag_rst_cnt",
+        "value": 1.0,
+        "recon_error": 172.44557189941406
+      },
+      {
+        "feature": "tcpflag_ack_cnt",
+        "value": 570.0,
+        "recon_error": 136.5832977294922
+      },
+      {
+        "feature": "tcpflag_syn_cnt",
+        "value": 1.0,
+        "recon_error": 63.50154495239258
+      },
+      {
+        "feature": "port_443_ratio",
+        "value": 0.0104712041884816,
+        "recon_error": 46.824951171875
+      },
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.0017513134851138,
+        "recon_error": 43.1129264831543
+      }
+    ]
+  },
+  "sentry1_hour_30_11_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|612": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 3.5554518699645996,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 1.0,
+        "recon_error": 119.01223754882812
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 1.0,
+        "recon_error": 66.31437683105469
+      },
+      {
+        "feature": "topic_unique",
+        "value": 3.0,
+        "recon_error": 29.33555030822754
+      },
+      {
+        "feature": "mqtt_type_entropy",
+        "value": 1.5,
+        "recon_error": 10.731751441955566
+      },
+      {
+        "feature": "msg_len_std",
+        "value": 43.0,
+        "recon_error": 9.462410926818848
+      }
+    ]
+  },
+  "sentry1_hour_30_11_50_02_91_c9_4b_b5|50:02:91:c9:4b:b5|648": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.3780404329299927,
+    "top_features": [
+      {
+        "feature": "mqtt_connect_cnt",
+        "value": 0.0,
+        "recon_error": 56.488983154296875
+      },
+      {
+        "feature": "mqtt_subscribe_cnt",
+        "value": 3.0,
+        "recon_error": 37.079925537109375
+      },
+      {
+        "feature": "topic_unique",
+        "value": 4.0,
+        "recon_error": 4.1860127449035645
+      },
+      {
+        "feature": "msg_len_std",
+        "value": 0.0,
+        "recon_error": 3.624983310699463
+      },
+      {
+        "feature": "ttl_std",
+        "value": 0.0,
+        "recon_error": 1.9380064010620117
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|111": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.4251298904418945,
+    "top_features": [
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 95.72494506835938
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 51.82201385498047
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 42.81087875366211
+      },
+      {
+        "feature": "port_123_ratio",
+        "value": 0.0,
+        "recon_error": 41.70492935180664
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 0.0,
+        "recon_error": 27.9119930267334
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|117": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.115706920623779,
+    "top_features": [
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 90.09467315673828
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 56.482913970947266
+      },
+      {
+        "feature": "port_123_ratio",
+        "value": 0.0,
+        "recon_error": 38.43291473388672
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 37.896114349365234
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 0.0,
+        "recon_error": 26.66788673400879
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|123": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.118621349334717,
+    "top_features": [
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 90.19941711425781
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 56.36292266845703
+      },
+      {
+        "feature": "port_123_ratio",
+        "value": 0.0,
+        "recon_error": 38.68624496459961
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 38.0078239440918
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 0.0,
+        "recon_error": 26.77805519104004
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|129": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 4.701154708862305,
+    "top_features": [
+      {
+        "feature": "iat_std",
+        "value": 1.00668826015457,
+        "recon_error": 65.92508697509766
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 53.88071823120117
+      },
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 42.5500602722168
+      },
+      {
+        "feature": "iat_max",
+        "value": 2.4868860244750977,
+        "recon_error": 25.698945999145508
+      },
+      {
+        "feature": "tcpflag_rst_ratio",
+        "value": 0.0,
+        "recon_error": 24.543046951293945
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|135": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.163767337799072,
+    "top_features": [
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 91.23767852783203
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 55.38551330566406
+      },
+      {
+        "feature": "port_123_ratio",
+        "value": 0.0,
+        "recon_error": 39.85000228881836
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 38.97709274291992
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 0.0,
+        "recon_error": 27.256183624267578
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|141": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.109304428100586,
+    "top_features": [
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 89.89968872070312
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 56.81090545654297
+      },
+      {
+        "feature": "port_123_ratio",
+        "value": 0.0,
+        "recon_error": 37.77452087402344
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 37.56830978393555
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 0.0,
+        "recon_error": 26.41610336303711
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|147": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.114974498748779,
+    "top_features": [
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 90.05933380126953
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 56.652915954589844
+      },
+      {
+        "feature": "port_123_ratio",
+        "value": 0.0,
+        "recon_error": 38.01310348510742
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 37.718109130859375
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 0.0,
+        "recon_error": 26.519248962402344
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|153": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.117675304412842,
+    "top_features": [
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 90.1642074584961
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 56.53287887573242
+      },
+      {
+        "feature": "port_123_ratio",
+        "value": 0.0,
+        "recon_error": 38.264530181884766
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 37.829429626464844
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 0.0,
+        "recon_error": 26.62888526916504
+      }
+    ]
+  },
+  "smart_plug_software_40_4c_ca_f9_83_fc|40:4c:ca:f9:83:fc|159": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 5.120929718017578,
+    "top_features": [
+      {
+        "feature": "port_8883_ratio",
+        "value": 1.0,
+        "recon_error": 90.2823257446289
+      },
+      {
+        "feature": "tcpflag_fin_ratio",
+        "value": 0.0,
+        "recon_error": 56.3962287902832
+      },
+      {
+        "feature": "port_123_ratio",
+        "value": 0.0,
+        "recon_error": 38.54930877685547
+      },
+      {
+        "feature": "iat_std",
+        "value": 0.0,
+        "recon_error": 37.957008361816406
+      },
+      {
+        "feature": "mqtt_len_std",
+        "value": 0.0,
+        "recon_error": 26.752206802368164
+      }
+    ]
+  },
+  "uprint 30min_b8_27_eb_82_05_a1|b8:27:eb:82:05:a1|338": {
+    "label": "anomaly",
+    "method": "autoencoder_reconstruction_error",
+    "ae_score": 1.6041488647460938,
+    "top_features": [
+      {
+        "feature": "win_std",
+        "value": 30046.381346178776,
+        "recon_error": 40.81048583984375
+      },
+      {
+        "feature": "iat_std",
+        "value": 2.3604824542999268,
+        "recon_error": 33.29997634887695
+      },
+      {
+        "feature": "tcpflag_psh_ratio",
+        "value": 0.3333333333333333,
+        "recon_error": 15.426259994506836
+      },
+      {
+        "feature": "tcpflag_syn_ratio",
+        "value": 0.3333333333333333,
+        "recon_error": 7.188503742218018
+      },
+      {
+        "feature": "iat_max",
+        "value": 4.812347888946533,
+        "recon_error": 5.172837734222412
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "identity": {
+    "student_distilled": {
+      "accuracy": 0.5439237167782511,
+      "macro_f1": 0.28104861087830674,
+      "params": 3665,
+      "size_kb": 17.125,
+      "latency_ms_numpy": 1.1297649999505666
+    },
+    "student_hard_labels": {
+      "accuracy": 0.9269628727936701,
+      "macro_f1": 0.8915071350032358,
+      "params": 3665,
+      "size_kb": 17.125,
+      "latency_ms_numpy": 1.0952999999972235
+    },
+    "decision_tree": {
+      "accuracy": 0.9351795496043822,
+      "macro_f1": 0.9104026311283827,
+      "size_kb": 99.7470703125,
+      "latency_ms": 0.17279000003327383
+    },
+    "teacher_lightgbm": {
+      "accuracy": 0.5218096977074457,
+      "macro_f1": 0.25076084305670754,
+      "size_kb": 1577.662109375,
+      "latency_ms": 1.0086649999720976
+    }
+  },
+  "attack": {
+    "student_distilled": {
+      "accuracy": 0.9997973041451302,
+      "macro_f1": 0.49994932090006083,
+      "params": 3410,
+      "size_kb": 16.12890625,
+      "latency_ms_numpy": 2.5609500000427943
+    },
+    "student_hard_labels": {
+      "accuracy": 0.9989865207256512,
+      "macro_f1": 0.5830798093499645,
+      "params": 3410,
+      "size_kb": 16.12890625,
+      "latency_ms_numpy": 1.0204650000559923
+    },
+    "decision_tree": {
+      "accuracy": 0.9990878686530861,
+      "macro_f1": 0.6536179706911414,
+      "size_kb": 3.404296875,
+      "latency_ms": 0.18566000007922412
+    },
+    "teacher_lightgbm": {
+      "accuracy": 0.9971622580318232,
+      "macro_f1": 0.4992895564802598,
+      "size_kb": 344.0859375,
+      "latency_ms": 1.1640749999969557
+    }
+  }
+}

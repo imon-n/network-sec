@@ -1,0 +1,3 @@
+device_id,device_name,mac_address,source_packets,destination_packets,total_packet_occurrences
+DEVICE_001,Device-D499EB,3e:f8:62:d4:99:eb,1124,1045,2169
+DEVICE_002,Device-F7D548,40:4c:ca:f7:d5:48,1045,1124,2169

@@ -1,0 +1,28 @@
+[
+  {
+    "timestamp": 1728891453.902697,
+    "device_mac": "3e:f8:62:d4:99:eb",
+    "device": "b8:27:eb:d7:50:f4",
+    "kind": "unknown_device",
+    "label": "new_device_observed",
+    "window_index": 0,
+    "status": "unknown_device",
+    "details": {
+      "mahalanobis_score": 14.07007915563311,
+      "threshold": 13.337067056011097
+    }
+  },
+  {
+    "timestamp": 1728891453.902697,
+    "device_mac": "40:4c:ca:f7:d5:48",
+    "device": "b8:27:eb:d7:50:f4",
+    "kind": "unknown_device",
+    "label": "new_device_observed",
+    "window_index": 6,
+    "status": "unknown_device",
+    "details": {
+      "mahalanobis_score": 14.07006996207307,
+      "threshold": 13.337067056011097
+    }
+  }
+]

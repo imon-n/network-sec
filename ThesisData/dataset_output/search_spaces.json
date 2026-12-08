@@ -1,0 +1,17 @@
+{
+  "trials_per_model": 20,
+  "objective": "macro-F1 on validation split",
+  "sampler": "TPE",
+  "random_seed": 42,
+  "training_split": "train",
+  "validation_split": "val",
+  "test_split_used_for_tuning": false,
+  "spaces": {
+    "lgbm": "return {\"n_estimators\": t.suggest_int(\"n_estimators\", 100, 400), \"learning_rate\": t.suggest_float(\"learning_rate\", 0.02, 0.3, log=True),\n                \"num_leaves\": t.suggest_int(\"num_leaves\", 7, 63), \"min_child_samples\": t.suggest_int(\"min_child_samples\", 3, 30),\n                \"subsample\": t.suggest_float(\"subsample\", 0.6, 1.0), \"colsample_bytree\": t.suggest_float(\"colsample_bytree\", 0.5, 1.0),\n                \"reg_lambda\": t.suggest_float(\"reg_lambda\", 1e-3, 10, log=True)}",
+    "rf": "return {\"n_estimators\": t.suggest_int(\"n_estimators\", 100, 400), \"max_depth\": t.suggest_int(\"max_depth\", 4, 30),\n                \"min_samples_leaf\": t.suggest_int(\"min_samples_leaf\", 1, 5), \"max_features\": t.suggest_categorical(\"max_features\", [\"sqrt\", \"log2\", 0.5])}",
+    "xgb": "return {\"n_estimators\": t.suggest_int(\"n_estimators\", 100, 400), \"max_depth\": t.suggest_int(\"max_depth\", 3, 9),\n                \"learning_rate\": t.suggest_float(\"learning_rate\", 0.02, 0.3, log=True), \"subsample\": t.suggest_float(\"subsample\", 0.6, 1.0),\n                \"colsample_bytree\": t.suggest_float(\"colsample_bytree\", 0.5, 1.0)}",
+    "catboost": "return {\"iterations\": t.suggest_int(\"iterations\", 100, 400), \"depth\": t.suggest_int(\"depth\", 4, 8),\n                \"learning_rate\": t.suggest_float(\"learning_rate\", 0.02, 0.3, log=True), \"l2_leaf_reg\": t.suggest_float(\"l2_leaf_reg\", 1, 10, log=True)}",
+    "dt": "return {\"max_depth\": t.suggest_int(\"max_depth\", 3, 30), \"min_samples_leaf\": t.suggest_int(\"min_samples_leaf\", 1, 10),\n                \"criterion\": t.suggest_categorical(\"criterion\", [\"gini\", \"entropy\"])}",
+    "knn": "return {\"n_neighbors\": t.suggest_int(\"n_neighbors\", 1, 15), \"weights\": t.suggest_categorical(\"weights\", [\"uniform\", \"distance\"])}\n    raise ValueError(name)"
+  }
+}

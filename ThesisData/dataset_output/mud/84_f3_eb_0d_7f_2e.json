@@ -1,0 +1,52 @@
+{
+ "ietf-access-control-list:acls": {
+  "acl": [
+   {
+    "aces": {
+     "ace": [
+      {
+       "actions": {
+        "forwarding": "accept"
+       },
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 1883
+         }
+        }
+       },
+       "name": "tcp-1883"
+      }
+     ]
+    },
+    "name": "84:f3:eb:0d:7f:2e-from",
+    "type": "ipv4-acl-type"
+   }
+  ]
+ },
+ "ietf-mud:mud": {
+  "cache-validity": 48,
+  "from-device-policy": {
+   "access-lists": {
+    "access-list": [
+     {
+      "name": "84:f3:eb:0d:7f:2e-from"
+     }
+    ]
+   }
+  },
+  "is-supported": true,
+  "last-update": "1970-01-01T00:00:00+00:00",
+  "mud-url": "https://vendor.example/mud/84:f3:eb:0d:7f:2e.json",
+  "mud-version": 1,
+  "systeminfo": "84:f3:eb:0d:7f:2e ()"
+ },
+ "x-limits": {
+  "max_pkt_rate": 4.0,
+  "max_unique_dst_ports": 4
+ }
+}

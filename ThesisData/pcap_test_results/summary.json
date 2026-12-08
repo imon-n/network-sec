@@ -1,0 +1,17 @@
+{
+  "pcap": "E:\\iot-fp\\ThesisData\\attacksplug.pcap",
+  "total_packets": 2169,
+  "unique_mac_addresses": 2,
+  "source_mac_devices": 2,
+  "total_windows": 22,
+  "features_used": 88,
+  "known_windows": 1,
+  "unknown_windows": 21,
+  "attack_predictions": 0,
+  "benign_predictions": 22,
+  "ground_truth_available": false,
+  "training_performed": false,
+  "metrics_calculated": false,
+  "device_inventory": "E:\\iot-fp\\ThesisData\\pcap_test_results\\device_inventory.csv",
+  "results": "E:\\iot-fp\\ThesisData\\pcap_test_results"
+}

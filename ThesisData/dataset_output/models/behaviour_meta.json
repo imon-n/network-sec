@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "benign",
+    "unknown_attack"
+  ],
+  "ae": {
+    "all": {
+      "n_train": 29595,
+      "threshold": 1.0763697290420537
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+ "ietf-access-control-list:acls": {
+  "acl": [
+   {
+    "aces": {
+     "ace": [
+      {
+       "actions": {
+        "forwarding": "accept"
+       },
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 53
+         }
+        }
+       },
+       "name": "tcp-53"
+      },
+      {
+       "actions": {
+        "forwarding": "accept"
+       },
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 80
+         }
+        }
+       },
+       "name": "tcp-80"
+      },
+      {
+       "actions": {
+        "forwarding": "accept"
+       },
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 443
+         }
+        }
+       },
+       "name": "tcp-443"
+      }
+     ]
+    },
+    "name": "00:02:75:f6:e3:cb-from",
+    "type": "ipv4-acl-type"
+   }
+  ]
+ },
+ "ietf-mud:mud": {
+  "cache-validity": 48,
+  "from-device-policy": {
+   "access-lists": {
+    "access-list": [
+     {
+      "name": "00:02:75:f6:e3:cb-from"
+     }
+    ]
+   }
+  },
+  "is-supported": true,
+  "last-update": "1970-01-01T00:00:00+00:00",
+  "mud-url": "https://vendor.example/mud/00:02:75:f6:e3:cb.json",
+  "mud-version": 1,
+  "systeminfo": "00:02:75:f6:e3:cb ()"
+ },
+ "x-limits": {
+  "max_pkt_rate": 10.053999999999997,
+  "max_unique_dst_ports": 5
+ }
+}
